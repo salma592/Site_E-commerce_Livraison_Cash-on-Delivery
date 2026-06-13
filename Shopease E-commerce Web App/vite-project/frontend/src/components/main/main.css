@@ -1,0 +1,138 @@
+.animated-title {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 1.2s ease-out forwards;
+  animation-delay: 0.3s;
+  position: relative;
+}
+
+.animated-title::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 2px;
+  background-color: #b2a4d4;
+  animation: lineGrow 0.8s ease-out forwards;
+  animation-delay: 1s;
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes lineGrow {
+  0% {
+    width: 0;
+  }
+  100% {
+    width: 100px;
+  }
+}
+
+/* Styles pour le header fixe */
+.fixed-header {
+  /* position: fixed; */ /* Temporarily disable fixed position */
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: white;
+  /* z-index: 1000; */ /* Temporarily disable z-index */
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Ajouter un padding au contenu principal pour compenser le header fixe */
+.main-content {
+  padding-top: 80px; /* Ajustez cette valeur selon la hauteur de votre header */
+}
+
+.custom-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 1;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.custom-arrow:hover {
+  background-color: #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.custom-arrow svg {
+  width: 24px;
+  height: 24px;
+  color: #333;
+}
+
+.prev-arrow {
+  left: -20px;
+}
+
+.next-arrow {
+  right: -20px;
+}
+
+/* Ajustement pour les écrans mobiles */
+@media (max-width: 768px) {
+  .custom-arrow {
+    width: 32px;
+    height: 32px;
+  }
+
+  .custom-arrow svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .prev-arrow {
+    left: -10px;
+  }
+
+  .next-arrow {
+    right: -10px;
+  }
+}
+
+/* Ajustement pour les très petits écrans */
+@media (max-width: 480px) {
+  .custom-arrow {
+    width: 28px;
+    height: 28px;
+  }
+
+  .custom-arrow svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .prev-arrow {
+    left: -5px;
+  }
+
+  .next-arrow {
+    right: -5px;
+  }
+}

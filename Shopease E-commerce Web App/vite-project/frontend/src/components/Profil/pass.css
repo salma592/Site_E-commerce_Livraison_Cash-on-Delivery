@@ -1,0 +1,46 @@
+.change-password-container {
+    padding: 2rem;
+    max-width: 600px;
+    margin: 2rem auto;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+  
+  .change-password-container h2 {
+    margin-bottom: 1.5rem;
+    color: #333;
+  }
+  
+  .change-password-container label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+  }
+  
+  .change-password-container input {
+    width: 100%;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+  }
+  
+  .change-password-container button {
+    padding: 0.5rem 1rem;
+    margin-right: 1rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  .change-password-container button[type="submit"] {
+    background-color: #28a745;
+    color: white;
+  }
+  
+  .change-password-container button[type="button"] {
+    background-color: #6c757d;
+    color: white;
+  }
+  

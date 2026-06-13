@@ -1,0 +1,418 @@
+/* Reset et styles de base */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+/* Variables CSS */
+:root {
+  --primaryColor: hsl(94, 55%, 56%);
+  --hoverColor: #848d62;
+  --paleGreen: #848d62;
+  --whiteColor: hsl(0, 0%, 100%);
+  --blackColor: hsl(0, 0%, 18%);
+  --greyText: hsl(0, 0%, 75%);
+  --bgColor: hsl(113, 11%, 85%);
+  --inputColor: hsl(330, 12%, 97%);
+  --itemCardColor: hsl(154, 14%, 98%);
+}
+
+/* Classes utilitaires */
+.flex {
+  display: flex;
+  align-items: center;
+}
+
+.grid {
+  display: grid;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+/* Statue de login */
+.message {
+  display: none;
+}
+
+.showMessage {
+  height: 30px;
+  padding-top: 10px;
+  padding-left: 10px;
+  display: block;
+  color: var(--whiteColor);
+  background: rgb(255, 0, 0);
+  border-radius: 3px;
+  text-align: center;
+}
+
+.btn {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  color: var(--greyText);
+  /* color: #848d62; */
+}
+
+.btn .icon {
+  margin-left: 0.5rem;
+}
+
+.btn:hover {
+  color: var(--primaryColor);
+  background: var(--paleGreen);
+}
+
+a {
+  text-decoration: none;
+}
+
+li {
+  list-style: none;
+}
+
+.icon {
+  font-size: var(--h2FontSize);
+  cursor: pointer;
+}
+
+img,
+video {
+  height: auto;
+  width: 100%;
+}
+
+/* Note: La classe .html semble incomplète ou mal placée */
+.html {
+  display: grid;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.loginPage,
+.RegisterPage {
+  height: 100vh;
+  width: 100%;
+  margin: auto;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 7px 50px rgb(214, 223, 213);
+  padding-top: 1rem;
+}
+
+.container {
+  height: 75vh;
+  width: 60%;
+  margin: auto;
+  justify-content: space-between;
+  border-radius: 10px;
+  background-color: hsl(0, 0%, 91%);
+  /* margin-top: 0; */
+
+  .videoDiv {
+    position: relative;
+    display: flex;
+    flex-basis: 50%;
+    width: 70%;
+    height: 100%;
+    padding: 0 1.544rem;
+    text-align: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: auto;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  video,
+  .footerDiv {
+    position: absolute;
+  }
+
+  video {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+  }
+
+  .textDiv {
+    position: relative;
+  }
+
+  .title {
+    color: var(--whiteColor);
+    font-size: 35px;
+    font-weight: 800;
+  }
+
+  .footerDiv {
+    bottom: 0px;
+    padding: 0 0 rem;
+    height: 80px;
+    width: 100%;
+    margin-left: 0;
+    background-color: #000;
+    left: 0;
+    right: 0;
+    justify-content: space-between;
+    backdrop-filter: blur(1px);
+    border-radius: 10px;
+  }
+
+  .text {
+    color: var(--whiteColor);
+    margin-left: 15px;
+  }
+
+  .btn {
+    background: var(--whiteColor);
+    color: var(--paleGreen);
+    padding: 0.8rem 1.5rem;
+    border-radius: 10px;
+    font-weight: 400;
+    transition: 0.3s ease;
+    margin-right: 10px;
+
+    &:hover {
+      background-color: var(--hoverColor);
+      color: var(--blackColor);
+    }
+  }
+}
+
+.formDiv {
+  flex-basis: 50%;
+  margin: auto;
+  flex-direction: column;
+  gap: 1.5;
+  transform: translateY(-1rem);
+}
+
+.headerDiv {
+  text-align: center;
+  padding: 1.5rem;
+}
+
+.headerDiv img {
+  width: 60px;
+  padding-bottom: -5rem;
+}
+
+.headerDiv h3 {
+  font-size: 25px;
+  color: var(--blackColor);
+  font-weight: 600;
+}
+
+.form {
+  gap: 1rem;
+}
+
+.inputDiv {
+  .icon {
+    color: var(--greyText);
+  }
+
+  input {
+    background-color: transparent;
+    outline: none;
+    border: none;
+    width: 200px;
+  }
+
+  label {
+    color: var(--blackColor);
+    font-weight: 400;
+    font-size: 14px;
+    padding: 0.5rem 0;
+    display: block;
+  }
+
+  .input {
+    gap: 0.5rem;
+    padding: 1rem;
+    background: var(--inputColor);
+    border-radius: 10px;
+  }
+}
+
+.btn {
+  padding: 0.8rem;
+  background: var(--paleGreen);
+  border-radius: 10px;
+  color: var(--whiteColor);
+  align-items: center;
+  margin: auto;
+  justify-content: center;
+  font-size: 16px;
+  width: 100%;
+  gap: 0.5rem;
+  transition: 0.3s ease;
+}
+
+.btn .icon {
+  font-size: 25px;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: var(--hoverColor);
+  color: var(--blackColor);
+}
+
+.forgotPassword {
+  color: var(--blackColor);
+  opacity: 0.7;
+  text-align: center;
+
+  a {
+    text-decoration: underline;
+    cursor: pointer;
+  }
+}
+
+.RegisterPage .inputDiv {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.1rem;
+}
+
+.RegisterPage .inputDiv label {
+  width: 100px;
+}
+
+.RegisterPage .inputDiv .input {
+  flex: 1;
+}
+
+.RegisterPage .container {
+  width: 100%;
+}
+
+.RegisterPage {
+  .videoDiv {
+    flex-basis: 40% !important;
+    width: 50% !important;
+  }
+
+  .form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+
+    .btn[type="submit"] {
+      grid-column: span 2;
+      font-size: 18px !important;
+    }
+  }
+
+  .inputDiv {
+    .input {
+      width: 100%;
+    }
+  }
+
+  @media (max-width: 992px) {
+    .container {
+      flex-direction: column;
+      
+      .videoDiv,
+      .formDiv {
+        width: 100% !important;
+        flex-basis: 100% !important;
+      }
+
+      .form {
+        grid-template-columns: 1fr;
+
+        .btn[type="submit"] {
+          grid-column: span 1;
+        }
+      }
+    }
+  }
+}
+
+/* Diminuer la taille du bouton */
+.RegisterPage .form .btn[type="submit"] {
+  width: auto !important;
+  padding: 0.5rem 2rem !important;
+  display: inline-flex !important;
+  margin: 0 auto !important;
+  grid-column: 1 / -1 !important;
+}
+
+.RegisterPage .form .btn[type="submit"] .icon {
+  margin-left: 0.3rem !important;
+}
+
+.RegisterPage {
+  .inputDiv .input {
+    padding: 0.7rem !important;
+    height: 42px !important;
+  }
+
+  .inputDiv .icon {
+    font-size: 18px !important;
+    margin-right: 0.5rem !important;
+  }
+
+  .inputDiv input {
+    font-size: 13px !important;
+  }
+}
+
+
+/* Style spécifique pour le champ Sexe */
+.inputDiv select {
+  width: 100%;
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-color: #fff;
+  font-size: 14px;
+  color: #333;
+  outline: none;
+  transition: all 0.3s ease;
+  appearance: none; /* Supprime le style par défaut du navigateur */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  cursor: pointer;
+}
+
+.inputDiv select:focus {
+  border-color: #9a6ee2;
+  box-shadow: 0 0 0 2px rgba(154, 110, 226, 0.2);
+}
+
+/* Style pour l'icône du select */
+.inputDiv .icon {
+  margin-right: 10px;
+  color: #9a6ee2;
+}
+
+/* Style pour la flèche du select */
+.inputDiv {
+  position: relative;
+}
+
+ 
+
+/* Style pour les options */
+.inputDiv select option {
+  padding: 10px;
+  background-color: #fff;
+  color: #333;
+}
+
+.inputDiv select option:hover {
+  background-color: #f0e6ff;
+}
